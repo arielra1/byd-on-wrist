@@ -1,0 +1,18 @@
+.community { max-width: 49rem; }
+.community form { border: 1px solid var(--line); border-radius: .85rem; padding: clamp(1rem, 4vw, 1.8rem); background: var(--panel); }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.community label { display: block; font-weight: 650; }
+.community label span { color: var(--muted); font-weight: 400; }
+.community :is(input, select, button) { font: inherit; }
+.community :is(input:not([type=checkbox]), select) { width: 100%; display: block; padding: .65rem .75rem; margin: .35rem 0 .7rem; border: 1px solid var(--line); border-radius: .4rem; background: var(--bg); color: var(--text); }
+.community fieldset { margin: 1.25rem 0; border: 1px solid var(--line); border-radius: .4rem; padding: .65rem .85rem; }
+.community legend { padding-inline: .35rem; font-weight: 650; }
+.community .choice { display: flex; align-items: center; gap: .65rem; padding-block: .4rem; }
+.community input[type=checkbox] { accent-color: var(--accent); inline-size: 1.1rem; block-size: 1.1rem; }
+.community .button { cursor: pointer; border: 1px solid transparent; }
+.community .secondary { background: transparent; border-color: var(--line); color: var(--text); }
+.community :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.community .local-note { padding: .8rem 1rem; border-inline-start: 3px solid var(--accent); }
+.community [role=status] { overflow-wrap: anywhere; margin-bottom: 0; }
+.community .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+@media (max-width: 40rem) { .form-grid { grid-template-columns: 1fr; } }
