@@ -21,8 +21,8 @@
 <p><a href="./" lang="en">English</a></p>
 <h1>Participa en la comunidad</h1>
 <p class="lede">Inscríbete para futuras pruebas o recibe novedades. El registro es opcional. La DEMO sin conexión funciona sin una cuenta.</p>
-<p class="local-note">Solo para pruebas locales. Usa datos ficticios y un correo como <strong>tester@example.test</strong>. El prototipo no envía correos.</p>
-<form method="dialog" id="register" autocomplete="off">
+<p class="local-note" id="local-data-note">Solo para pruebas locales. Usa datos ficticios y un correo como <strong>tester@example.test</strong>. El prototipo no envía correos.</p>
+<form method="dialog" id="register" aria-describedby="local-data-note consent-note" autocomplete="off">
 <div class="form-grid">
 <label>Nombre <span>(opcional)</span><input name="name" maxlength="80"></label>
 <label>Correo electrónico<input name="email" type="email" required maxlength="254" placeholder="tester@example.test"></label>
@@ -287,7 +287,7 @@
 <label class="choice"><input type="checkbox" name="testing"> Acepto que me contacten para futuras pruebas.</label>
 <label class="choice"><input type="checkbox" name="updates"> Acepto recibir novedades del proyecto.</label>
 </fieldset>
-<p class="notice">Elige al menos una opción. <a href="./privacidad.html">Aviso de privacidad del registro</a></p>
+<p class="notice" id="consent-note">Elige al menos una opción. <a href="./privacidad.html">Aviso de privacidad del registro</a></p>
 <button class="button">Solicitar verificación</button>
 <p role="status" id="register-status"></p>
 </form>

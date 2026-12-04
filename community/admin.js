@@ -64,6 +64,7 @@ find("login").addEventListener("click", handle(async () => {
   await list();
   find("dashboard").hidden = false;
   find("login").hidden = true;
+  find("dashboard-heading").focus();
 }));
 find("filters").addEventListener("submit", handle(list));
 find("export").addEventListener("click", handle(async () => {

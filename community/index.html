@@ -21,8 +21,8 @@
 <p><a href="./es.html" lang="es">Español</a></p>
 <h1>Stay in the loop.</h1>
 <p class="lede">Volunteer for future testing or receive project updates. Registration is optional. The offline DEMO works without an account.</p>
-<p class="local-note">Local test only. Use fictional details and an email such as <strong>tester@example.test</strong>. The prototype does not send email.</p>
-<form method="dialog" id="register" autocomplete="off">
+<p class="local-note" id="local-data-note">Local test only. Use fictional details and an email such as <strong>tester@example.test</strong>. The prototype does not send email.</p>
+<form method="dialog" id="register" aria-describedby="local-data-note consent-note" autocomplete="off">
 <div class="form-grid">
 <label>Name <span>(optional)</span><input name="name" maxlength="80"></label>
 <label>Email address<input name="email" type="email" required maxlength="254" placeholder="tester@example.test"></label>
@@ -287,7 +287,7 @@
 <label class="choice"><input type="checkbox" name="testing"> Contact me about future testing.</label>
 <label class="choice"><input type="checkbox" name="updates"> Send me project updates.</label>
 </fieldset>
-<p class="notice">Use at least one option. <a href="./privacy.html">Registration privacy notice</a></p>
+<p class="notice" id="consent-note">Use at least one option. <a href="./privacy.html">Registration privacy notice</a></p>
 <button class="button">Request verification</button>
 <p role="status" id="register-status"></p>
 </form>

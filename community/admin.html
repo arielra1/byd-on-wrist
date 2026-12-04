@@ -5,10 +5,11 @@
 <p class="eyebrow">Private administration · local preview</p><h1>Community registrations</h1>
 <p class="local-note">Synthetic data. This build uses a local test identity. Staging requires managed sign-in, MFA and administrator roles.</p>
 <button id="login" class="button">Open synthetic dashboard</button>
-<section id="dashboard" hidden>
+<section id="dashboard" aria-labelledby="dashboard-heading" hidden>
+<h2 id="dashboard-heading" tabindex="-1">Registration overview</h2>
 <div class="dashboard-cards" id="metrics"></div>
 <details><summary>Registration distribution</summary><dl id="distribution"></dl></details>
-<form method="dialog" id="filters" class="form-grid"><label>Search name, country or model<input name="search" maxlength="80"></label>
+<form method="dialog" id="filters" class="form-grid" aria-label="Filter registrations"><label>Search name, country or model<input name="search" maxlength="80"></label>
 <label>Country code<input name="country" maxlength="2"></label><label>Language<select name="language"><option value="">All</option><option value="en">English</option><option value="es">Spanish</option></select></label>
 <label>Testing status<select name="status"><option value="">All</option><option>prospective</option><option>invited</option><option>active</option><option>closed</option></select></label><button class="button">Apply filters</button></form>
 <button id="export" class="button secondary">Export filtered CSV</button>
