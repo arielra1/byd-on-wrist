@@ -17,3 +17,12 @@ distribution.
    **main** and **/(root)**, then save. Once Pages reports a successful
    deployment, open https://arielra1.github.io/byd-on-wrist/ and test each
    navigation link. The policy URL ends in /privacy/.
+
+## Secure Staging Phase 2 preview
+
+The `feature/secure-staging-phase-2` branch contains the English and Spanish
+local community forms, community privacy notice drafts and a synthetic
+administration view. Run them through the separate secure staging Python
+service in the application repository. The forms deliberately refuse to
+submit outside localhost. The registration preview is separate from the site's
+public pages and the offline Garmin DEMO.

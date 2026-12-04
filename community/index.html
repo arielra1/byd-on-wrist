@@ -17,14 +17,15 @@
 </div></header>
 <main id="main" class="shell">
 <article class="article community">
-<p class="eyebrow">Community prototype</p>
+<p class="eyebrow">Community registration · staging</p>
+<p><a href="./es.html" lang="es">Español</a></p>
 <h1>Stay in the loop.</h1>
 <p class="lede">Volunteer for future testing or receive project updates. Registration is optional. The offline DEMO works without an account.</p>
 <p class="local-note">Local test only. Use fictional details and an email such as <strong>tester@example.test</strong>. The prototype does not send email.</p>
 <form method="dialog" id="register" autocomplete="off">
 <div class="form-grid">
 <label>Name <span>(optional)</span><input name="name" maxlength="80"></label>
-<label>Email address<input name="email" type="email" required maxlength="80" placeholder="tester@example.test"></label>
+<label>Email address<input name="email" type="email" required maxlength="254" placeholder="tester@example.test"></label>
 <label>Country<select name="country" required><option value="">Choose a country</option>
 <option value="AF">Afghanistan</option>
 <option value="AL">Albania</option>
@@ -276,7 +277,7 @@
 <option value="ZW">Zimbabwe</option>
 <option value="AX">Åland Islands</option>
 </select></label>
-<label>Preferred language<input name="language" required maxlength="35" placeholder="e.g. Español"></label>
+<label>Preferred language<select name="language"><option value="en">English</option><option value="es">Español</option></select></label>
 <label>Garmin watch model<input name="watch" required maxlength="80" placeholder="e.g. Forerunner 965"></label>
 <label>BYD vehicle model<input name="vehicle" required maxlength="80" placeholder="e.g. ATTO 3"></label>
 <label>Vehicle year<input name="year" type="number" min="2003" max="2030" required></label>
@@ -286,33 +287,33 @@
 <label class="choice"><input type="checkbox" name="testing"> Contact me about future testing.</label>
 <label class="choice"><input type="checkbox" name="updates"> Send me project updates.</label>
 </fieldset>
-<p class="notice">Use at least one option. <a href="#privacy">Registration privacy notice</a></p>
+<p class="notice">Use at least one option. <a href="./privacy.html">Registration privacy notice</a></p>
 <button class="button">Request verification</button>
 <p role="status" id="register-status"></p>
 </form>
 
-<h2>Verify a demo registration</h2>
-<p>Copy the one-time synthetic verification code from the local server terminal. The code expires after 15 minutes.</p>
+<h2>Verify or manage a registration</h2>
+<p>Use the local mock inbox to copy a synthetic one-time code. Verification codes expire after 15 minutes.</p>
 <form method="dialog" id="verify" autocomplete="off">
-<label>Verification code<input name="code" required pattern="[A-Za-z0-9_\-]{43}"></label>
-<button class="button">Verify registration</button>
+<label>One-time code<input name="code" required pattern="[a-f0-9]{64}"></label>
+<div class="actions"><button class="button" value="verify">Verify email</button>
+<button class="button secondary" value="manage">Start management session</button></div>
 <p role="status" id="verify-status"></p>
 </form>
-
-<h2>Manage a demo registration</h2>
+<form method="dialog" id="request" autocomplete="off">
+<label>Registration email<input name="email" type="email" required></label>
+<button class="button">Request management code</button><p role="status" id="request-status"></p>
+</form>
 <form method="dialog" id="manage" autocomplete="off">
-<label>Management code<input name="code" required pattern="[A-Za-z0-9_\-]{43}"></label>
-<label>Unsubscribe from<select name="purpose"><option value="both">Testing and updates</option><option value="testing">Future testing only</option><option value="updates">Project updates only</option></select></label>
+<label>Unsubscribe from<select name="purpose"><option value="testing">Future testing</option><option value="updates">Project updates</option></select></label>
+<label>Deletion confirmation code<input name="confirmation"></label>
 <div class="actions"><button class="button" value="unsubscribe">Unsubscribe</button>
+<button class="button secondary" value="reauth">Request deletion code</button>
 <button class="button secondary" value="delete">Delete registration</button></div>
 <p role="status" id="manage-status"></p>
 </form>
-
-<h2 id="privacy">Registration privacy notice</h2>
-<p>This prototype accepts only synthetic addresses under <code>example.test</code>. Fictional submissions and consent choices are held in memory on the local server. Pending records expire after 15 minutes, verified records after 30 days, and all data is cleared on restart. You can withdraw either consent or delete the demo record using its management code.</p>
-<p>The proposed registration service would use verified email and the details supplied here to administer only the options you choose. The watch’s offline demo has a separate <a href="../privacy/">privacy policy</a>.</p>
+<details><summary>Local mock inbox</summary><button id="inbox" class="button secondary">Refresh mock inbox</button><ul id="messages" aria-live="polite"></ul></details>
 </article>
 </main>
 <footer class="footer"><div class="shell footer-inner"><p>Independent project by Ariel Rattner.</p></div></footer>
-</body>
-</html>
+</body></html>

@@ -16,3 +16,15 @@
 .community [role=status] { overflow-wrap: anywhere; margin-bottom: 0; }
 .community .actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 @media (max-width: 40rem) { .form-grid { grid-template-columns: 1fr; } }
+
+#messages { overflow-wrap: anywhere; padding-inline-start: 1.5rem; }
+.actions { flex-wrap: wrap; }
+select, input { min-width: 0; max-width: 100%; }
+:focus-visible { outline: 2px solid #b7e9ff; outline-offset: 4px; }
+summary { cursor: pointer; margin-block: 1rem; }
+.dashboard-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.dashboard-cards div { background: #171719; border: 1px solid #35353b; border-radius: 12px; padding: 1rem; }
+.dashboard-cards strong { display: block; font-size: 2rem; }
+.admin-list { display: grid; gap: 1rem; margin-block: 1.5rem; }
+.admin-list article { border: 1px solid #35353b; border-radius: 12px; padding: 1rem; }
+.admin-list h3 { margin: 0 0 .5rem; }
