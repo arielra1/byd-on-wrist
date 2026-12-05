@@ -26,3 +26,7 @@ administration view. Run them through the separate secure staging Python
 service in the application repository. The forms deliberately refuse to
 submit outside localhost. The registration preview is separate from the site's
 public pages and the offline Garmin DEMO.
+
+## Secure admin preview
+
+The Phase 3 feature branch contains a private-console interface preview. Open it through the loopback backend at `/community/admin.html` with synthetic fixtures. The static website does not provide admin authentication or a hosted backend.
