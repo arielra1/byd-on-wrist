@@ -30,3 +30,8 @@ public pages and the offline Garmin DEMO.
 ## Secure admin preview
 
 The Phase 3 feature branch contains a private-console interface preview. Open it through the loopback backend at `/community/admin.html` with synthetic fixtures. The static website does not provide admin authentication or a hosted backend.
+
+Phase 3.1 moved the administrative interface into the private application
+repository. Public Pages builds should use the reviewed public publishing
+branch. The offline community preview retains only the registration and
+privacy preview assets.
