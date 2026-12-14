@@ -3,45 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="Home for BYD on Wrist, an independent offline Connect IQ watch app preview.">
-<title>BYD on Wrist · Public Preview v0.5.2</title>
+<meta name="description" content="BYD on Wrist is an independent Garmin watch app with a public offline demo and limited private testing of read-only vehicle data.">
+<title>BYD on Wrist</title>
 <link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./home.css">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="shell header-inner">
-<a class="brand" href="./">BYD on Wrist</a>
-<nav aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="./privacy/">Privacy Policy</a><a href="./terms/">Terms of Use</a><a href="./disclaimer/">Disclaimer</a><a href="./support/">Support</a></nav>
+<a class="brand" href="./" aria-current="page">BYD on Wrist</a>
+<nav aria-label="Main navigation"><a href="#experience">Experience</a><a href="#compatibility">Compatibility</a><a href="./support/">Support</a></nav>
 </div></header>
 <main id="main" class="shell">
-<section class="hero">
-  <div>
-    <p class="eyebrow">Public Preview v0.5.2</p>
-    <h1>BYD on<br>Wrist<span>.</span></h1>
-    <p class="lede">Explore a vehicle dashboard on your Garmin Forerunner 965 using simulated readings. Live vehicle connectivity is under development.</p>
-    <a class="button" href="https://apps.garmin.com/en-US/apps/b793313c-e2ac-410b-bf7e-d2630858aa03">View Connect IQ listing</a>
+<section class="showroom" aria-labelledby="headline">
+  <div class="showroom-copy">
+    <p class="availability">Public offline demo</p>
+    <h1 id="headline">Your BYD. <span>On your wrist.</span></h1>
+    <p class="tagline">Independent · Practical · Built for BYD owners worldwide.</p>
+    <p class="intro">See what a battery, range and charging dashboard can look like on your Garmin. Explore the public demo with sample readings.</p>
+    <div class="links"><a class="button" href="https://apps.garmin.com/en-US/apps/b793313c-e2ac-410b-bf7e-d2630858aa03">View on Connect IQ</a><a href="#compatibility">Check compatibility</a></div>
   </div>
-  <figure class="showcase">
-    <div class="watch" aria-label="Illustration of the offline demo showing 85 percent battery and 360 kilometers of range" role="img">
-      <div class="dial">
-        <span class="dial-title">BYD on Wrist</span>
-        <strong>85<span>%</span></strong>
-        <span class="range">360 km</span>
-        <span class="sample">DEMO MODE</span>
-      </div>
+  <figure class="product-illustration">
+    <div class="watch-frame" role="img" aria-label="Concept watch illustration showing 85 percent battery and 360 kilometers of sample range">
+      <div class="watch-display"><span>BYD on Wrist</span><strong>85<small>%</small></strong><span class="distance">360 km</span><span class="mode">DEMO MODE</span></div>
     </div>
-    <figcaption>Illustration of the preview dashboard</figcaption>
+    <figcaption>Dashboard illustration</figcaption>
   </figure>
 </section>
-<section class="features" aria-label="Preview details">
-  <section><h2>Explore the watch app</h2><p>Try the dashboard and Glance, or explore demo screens for charging, tire pressure, doors and windows.</p></section>
-  <section><h2>All readings are simulated</h2><p>The preview runs offline. Live vehicle data and remote controls are unavailable.</p></section>
-  <section><h2>Private by design</h2><p>The watch app does not collect or transmit personal or vehicle data. <a href="privacy/">Read the Privacy Policy</a>.</p></section>
-</section></main>
+<section class="chapter" id="experience">
+  <h2>Vehicle information at a glance</h2>
+  <div class="cards">
+    <article><h3>Battery and range</h3><p>Explore the dashboard and Garmin Glance using simulated values.</p></article>
+    <article><h3>Vehicle details</h3><p>Browse sample charging, tire pressure, door and window screens.</p></article>
+    <article><h3>Private live testing</h3><p>Read-only telemetry is being tested separately. Remote controls and public vehicle pairing are unavailable.</p></article>
+  </div>
+</section>
+<section class="chapter compatibility" id="compatibility">
+  <h2>Garmin and BYD compatibility</h2>
+  <dl>
+    <div><dt>Physically verified live pairing</dt><dd>Forerunner 965 with the private Beta 0.6.5, tested on a 2022 BYD ATTO 3 with an Israeli account.</dd></div>
+    <div><dt>Public demo</dt><dd>Check the Connect IQ listing for supported Garmin models. The Universal build has 123 compile targets. Device-level testing varies.</dd></div>
+    <div><dt>Planned support</dt><dd>More Garmin devices, BYD models and markets are under evaluation. Compatibility depends on the watch, vehicle and account region.</dd></div>
+  </dl>
+</section>
+</main>
 <footer class="footer"><div class="shell footer-inner">
 <p>Developed independently by Ariel Rattner.<br>No affiliation with or endorsement by BYD or Garmin.</p>
-<a href="./support/">Contact support</a>
+<nav aria-label="Legal and support"><a href="./privacy/">Privacy</a><a href="./terms/">Terms</a><a href="./disclaimer/">Disclaimer</a><a href="./support/">Support</a></nav>
 </div></footer>
 </body>
 </html>
