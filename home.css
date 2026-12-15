@@ -27,3 +27,21 @@
   .showroom { gap: 1.5rem; }
   .watch-display strong { font-size: clamp(2.8rem, 15vw, 5rem); }
 }
+
+/* Original watch illustration. The portrait stock is decorative. */
+.product-illustration { isolation: isolate; padding-block: 3.2rem 1.1rem; }
+.portrait { position: absolute; z-index: -1; inset: 5% 17% 17%; border-radius: 2rem;
+  background: radial-gradient(ellipse at 48% 42%, #244e42, #152d2b 55%, #101b1d 85%);
+  outline: 1px solid #38514b; transform: rotate(-7deg); }
+.watch-frame::before { content: ""; position: absolute; z-index: -1; inset: -1.4rem 27%;
+  border-radius: .7rem; background: repeating-linear-gradient(0deg, #28383a 0 6px, #293e40 6px 7px); }
+.watch-frame::after { content: ""; position: absolute; inset-inline-end: -.56rem; inset-block-start: 35%;
+  width: .4rem; height: 17%; background: #8a9694; border-radius: .15rem; }
+.watch-display { background: radial-gradient(ellipse at 40% 4%, #132c26, #040908 55%); }
+.cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.cards article { border-inline-start: 3px solid #5ba980; }
+.getting-started { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 2rem; }
+@media (max-width: 44rem) {
+  .cards { grid-template-columns: 1fr; }
+  .portrait { inset-inline: 11%; }
+}
