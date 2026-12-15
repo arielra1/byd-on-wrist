@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimate charging cost · BYD on Wrist</title>
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="./tool.css">
+<script defer src="./calculator.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell header-inner">
+  <a class="brand" href="../../">BYD on Wrist</a>
+  <nav aria-label="Main navigation"><a href="../../#compatibility">Compatibility</a><a href="../../support/">Support</a></nav>
+</div></header>
+<main id="main" class="shell" tabindex="-1">
+  <h1>Estimate charging cost</h1>
+  <p>Use the battery’s usable capacity and your electricity tariff. Enter the price per kWh in your own currency.</p>
+  <form id="charging-form">
+    <label>Usable capacity (kWh)<input name="capacity" type="number" inputmode="decimal" min="0.1" max="500" step="any" required></label>
+    <label>Starting charge (%)<input name="start" type="number" inputmode="decimal" min="0" max="100" step="any" required></label>
+    <label>Target charge (%)<input name="target" type="number" inputmode="decimal" min="0" max="100" step="any" required></label>
+    <label>Tariff (per kWh)<input name="tariff" type="number" inputmode="decimal" min="0" max="1000000" step="any" required></label>
+    <label>Charging efficiency (%)<input name="efficiency" type="number" inputmode="decimal" min="10" max="100" step="any" value="90" required></label>
+    <button class="button" type="submit">Calculate estimate</button>
+  </form>
+  <p id="estimate" role="status" aria-live="polite"></p>
+  <p>Estimates exclude fixed fees and tariff changes. Actual energy use varies. The calculator runs in your browser and does not use vehicle data.</p>
+</main>
+<footer class="footer"><div class="shell footer-inner">
+  <p>Independent project. No affiliation with BYD or Garmin.</p><a href="../../privacy/">Privacy Policy</a>
+</div></footer>
+</body>
+</html>

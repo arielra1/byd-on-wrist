@@ -1,0 +1,6 @@
+#main { flex: 1; padding-block: 2rem; }
+#charging-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1rem; max-width: 54rem; }
+#charging-form label { display: grid; gap: .3rem; }
+#charging-form input { min-width: 0; width: 100%; padding: .65rem; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: .35rem; font: inherit; }
+#charging-form button { align-self: end; cursor: pointer; font: inherit; }
+#estimate:not(:empty) { background: var(--panel); padding: .8rem; border-inline-start: 3px solid var(--accent); max-width: 54rem; }
