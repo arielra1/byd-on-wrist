@@ -11,3 +11,7 @@ and a full accessibility audit remain open.
 Run `python -m http.server 18876 --bind 127.0.0.1` at the repository root and
 run `node tests/home-browser.cjs` in another terminal with Playwright and Chromium
 available. Set `SCREENSHOTS_DIR` to capture mobile and desktop screenshots.
+
+The charging calculator capture uses fictitious user-entered values at 390 pixels.
+Chromium verified the result, validation message, accessible status output, and no
+horizontal overflow. The calculator uses no provider or watch data.
