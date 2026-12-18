@@ -1,0 +1,49 @@
+"use strict";
+const byId = id => document.getElementById(id);
+const hebrew = document.documentElement.lang === "he";
+const menu = byId("menu");
+const setMenu = open => {
+  menu.setAttribute("aria-expanded", String(open));
+  byId("primary").classList.toggle("open", open);
+};
+menu.onclick = () => {
+  const open = menu.getAttribute("aria-expanded") !== "true";
+  setMenu(open);
+  if (open) byId("primary").querySelector("a").focus();
+};
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
+    setMenu(false);
+    menu.focus();
+  }
+});
+if (byId("search")) {
+  const normalize = str => str.toLowerCase().replace(/[\s-]/g, "");
+  function filter() {
+    const power = byId("powertrain").value;
+    const tested = byId("evidence").value;
+    let count = 0;
+    for (const card of document.querySelectorAll(".model")) {
+      card.hidden = !(normalize(card.textContent).includes(normalize(byId("search").value)) &&
+        (!power || power === card.dataset.power) && (!tested || tested === card.dataset.tested));
+      if (!card.hidden) count++;
+    }
+    byId("count").textContent = (hebrew ? "מספר תוצאות: " : "Results: ") + count;
+  }
+  for (const id of ["search", "powertrain", "evidence"]) byId(id).oninput = filter;
+  byId("reset").onclick = () => {
+    for (const id of ["search", "powertrain", "evidence"]) byId(id).value = "";
+    filter();
+    byId("search").focus();
+  };
+  filter();
+}
+if (byId("topic")) {
+  const draft = () => {
+    byId("draft").textContent = byId("topic").value + (hebrew ?
+      " — הייתי רוצה לראות בשעון … בזמן … זה יעזור לי …" :
+      " — On my watch I’d like to see … when … This would help me …");
+  };
+  byId("topic").oninput = draft;
+  draft();
+}
