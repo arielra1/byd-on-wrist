@@ -47,3 +47,29 @@ if (byId("topic")) {
   byId("topic").oninput = draft;
   draft();
 }
+if (byId("watch")) {
+  const search = byId("watch"), layout = byId("layout");
+  const normalize = value => value.normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const profiles = [...document.querySelectorAll("[data-profile]")].map(item => ({
+    item, name: normalize(item.querySelector("summary").textContent),
+    parts: normalize(item.querySelectorAll("p")[1].textContent)
+  }));
+  function match() {
+    const term = normalize(search.value);
+    let count = 0;
+    for (const {item,name,parts} of profiles) {
+      item.hidden = (layout.value && layout.value !== item.dataset.mode) ||
+        !(name.includes(term) || parts.includes(term));
+      if (!item.hidden) count++;
+    }
+    byId("total").textContent = count ? (hebrew ? "פרופילים: " : "Profiles: ") + count + " / " + profiles.length :
+      (hebrew ? "לא נמצאו תוצאות. נסו שם קצר יותר באותיות לטיניות." : "No matches. Try a shorter model name or reset the filters.");
+  }
+  search.oninput = layout.onchange = match;
+  byId("clear").onclick = () => {
+    layout.value = search.value = "";
+    match();
+    search.focus();
+  };
+  match();
+}
