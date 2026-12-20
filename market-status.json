@@ -1,0 +1,414 @@
+{
+  "asOf": "2026-12-20",
+  "description": "Public rollout inventory; no account identifiers, provider details, or eligibility guarantees.",
+  "markets": [
+    {
+      "code": "AE",
+      "status": "preparing"
+    },
+    {
+      "code": "AL",
+      "status": "preparing"
+    },
+    {
+      "code": "AR",
+      "status": "preparing"
+    },
+    {
+      "code": "AT",
+      "status": "trial"
+    },
+    {
+      "code": "AU",
+      "status": "preparing"
+    },
+    {
+      "code": "BA",
+      "status": "preparing"
+    },
+    {
+      "code": "BD",
+      "status": "preparing"
+    },
+    {
+      "code": "BE",
+      "status": "trial"
+    },
+    {
+      "code": "BG",
+      "status": "preparing"
+    },
+    {
+      "code": "BH",
+      "status": "preparing"
+    },
+    {
+      "code": "BN",
+      "status": "preparing"
+    },
+    {
+      "code": "BO",
+      "status": "preparing"
+    },
+    {
+      "code": "BR",
+      "status": "preparing"
+    },
+    {
+      "code": "BT",
+      "status": "preparing"
+    },
+    {
+      "code": "CH",
+      "status": "trial"
+    },
+    {
+      "code": "CL",
+      "status": "preparing"
+    },
+    {
+      "code": "CO",
+      "status": "preparing"
+    },
+    {
+      "code": "CR",
+      "status": "preparing"
+    },
+    {
+      "code": "CY",
+      "status": "preparing"
+    },
+    {
+      "code": "CZ",
+      "status": "preparing"
+    },
+    {
+      "code": "DE",
+      "status": "trial"
+    },
+    {
+      "code": "DK",
+      "status": "trial"
+    },
+    {
+      "code": "DO",
+      "status": "preparing"
+    },
+    {
+      "code": "EC",
+      "status": "preparing"
+    },
+    {
+      "code": "EE",
+      "status": "preparing"
+    },
+    {
+      "code": "EG",
+      "status": "preparing"
+    },
+    {
+      "code": "ES",
+      "status": "trial"
+    },
+    {
+      "code": "FI",
+      "status": "trial"
+    },
+    {
+      "code": "FR",
+      "status": "trial"
+    },
+    {
+      "code": "GB",
+      "status": "trial"
+    },
+    {
+      "code": "GR",
+      "status": "preparing"
+    },
+    {
+      "code": "GT",
+      "status": "preparing"
+    },
+    {
+      "code": "HK",
+      "status": "preparing"
+    },
+    {
+      "code": "HN",
+      "status": "preparing"
+    },
+    {
+      "code": "HR",
+      "status": "preparing"
+    },
+    {
+      "code": "HU",
+      "status": "preparing"
+    },
+    {
+      "code": "ID",
+      "status": "preparing"
+    },
+    {
+      "code": "IE",
+      "status": "preparing"
+    },
+    {
+      "code": "IL",
+      "status": "trial"
+    },
+    {
+      "code": "IN",
+      "status": "preparing"
+    },
+    {
+      "code": "IS",
+      "status": "preparing"
+    },
+    {
+      "code": "IT",
+      "status": "trial"
+    },
+    {
+      "code": "JO",
+      "status": "preparing"
+    },
+    {
+      "code": "JP",
+      "status": "preparing"
+    },
+    {
+      "code": "KH",
+      "status": "preparing"
+    },
+    {
+      "code": "KR",
+      "status": "preparing"
+    },
+    {
+      "code": "KW",
+      "status": "preparing"
+    },
+    {
+      "code": "KZ",
+      "status": "preparing"
+    },
+    {
+      "code": "LA",
+      "status": "preparing"
+    },
+    {
+      "code": "LI",
+      "status": "preparing"
+    },
+    {
+      "code": "LK",
+      "status": "preparing"
+    },
+    {
+      "code": "LT",
+      "status": "preparing"
+    },
+    {
+      "code": "LU",
+      "status": "preparing"
+    },
+    {
+      "code": "LV",
+      "status": "preparing"
+    },
+    {
+      "code": "MA",
+      "status": "preparing"
+    },
+    {
+      "code": "MC",
+      "status": "preparing"
+    },
+    {
+      "code": "MD",
+      "status": "preparing"
+    },
+    {
+      "code": "ME",
+      "status": "preparing"
+    },
+    {
+      "code": "MK",
+      "status": "preparing"
+    },
+    {
+      "code": "MM",
+      "status": "preparing"
+    },
+    {
+      "code": "MN",
+      "status": "preparing"
+    },
+    {
+      "code": "MO",
+      "status": "preparing"
+    },
+    {
+      "code": "MT",
+      "status": "preparing"
+    },
+    {
+      "code": "MU",
+      "status": "preparing"
+    },
+    {
+      "code": "MV",
+      "status": "preparing"
+    },
+    {
+      "code": "MX",
+      "status": "preparing"
+    },
+    {
+      "code": "MY",
+      "status": "preparing"
+    },
+    {
+      "code": "NC",
+      "status": "preparing"
+    },
+    {
+      "code": "NI",
+      "status": "preparing"
+    },
+    {
+      "code": "NL",
+      "status": "trial"
+    },
+    {
+      "code": "NO",
+      "status": "trial"
+    },
+    {
+      "code": "NP",
+      "status": "preparing"
+    },
+    {
+      "code": "NZ",
+      "status": "preparing"
+    },
+    {
+      "code": "OM",
+      "status": "preparing"
+    },
+    {
+      "code": "PA",
+      "status": "preparing"
+    },
+    {
+      "code": "PE",
+      "status": "preparing"
+    },
+    {
+      "code": "PF",
+      "status": "preparing"
+    },
+    {
+      "code": "PH",
+      "status": "preparing"
+    },
+    {
+      "code": "PK",
+      "status": "preparing"
+    },
+    {
+      "code": "PL",
+      "status": "trial"
+    },
+    {
+      "code": "PT",
+      "status": "trial"
+    },
+    {
+      "code": "PY",
+      "status": "preparing"
+    },
+    {
+      "code": "QA",
+      "status": "preparing"
+    },
+    {
+      "code": "RE",
+      "status": "preparing"
+    },
+    {
+      "code": "RO",
+      "status": "preparing"
+    },
+    {
+      "code": "RS",
+      "status": "preparing"
+    },
+    {
+      "code": "SA",
+      "status": "preparing"
+    },
+    {
+      "code": "SE",
+      "status": "trial"
+    },
+    {
+      "code": "SG",
+      "status": "preparing"
+    },
+    {
+      "code": "SI",
+      "status": "preparing"
+    },
+    {
+      "code": "SK",
+      "status": "preparing"
+    },
+    {
+      "code": "SV",
+      "status": "preparing"
+    },
+    {
+      "code": "TH",
+      "status": "preparing"
+    },
+    {
+      "code": "TR",
+      "status": "preparing"
+    },
+    {
+      "code": "UA",
+      "status": "preparing"
+    },
+    {
+      "code": "UY",
+      "status": "preparing"
+    },
+    {
+      "code": "UZ",
+      "status": "preparing"
+    },
+    {
+      "code": "VA",
+      "status": "preparing"
+    },
+    {
+      "code": "VN",
+      "status": "preparing"
+    },
+    {
+      "code": "XK",
+      "status": "review"
+    },
+    {
+      "code": "ZA",
+      "status": "preparing"
+    }
+  ],
+  "priority": [
+    "EC",
+    "MX"
+  ]
+}

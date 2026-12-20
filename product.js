@@ -73,3 +73,21 @@ if (byId("watch")) {
   };
   match();
 }
+
+if (byId("country-search")) {
+  const search=byId("country-search"), status=byId("country-status");
+  const cards=[...document.querySelectorAll("[data-country]")];
+  const normalize=value=>value.normalize("NFD").toLowerCase().replace(/\p{M}/gu,"").trim();
+  const filter=()=>{
+    const term=normalize(search.value);
+    let count=0;
+    for (const card of cards) {
+      card.hidden=!(normalize(card.dataset.search).includes(term)&&(!status.value||status.value===card.dataset.status));
+      if (!card.hidden) count++;
+    }
+    byId("country-count").textContent=(hebrew?"מדינות וטריטוריות: ":"Markets: ")+count+" / "+cards.length;
+  };
+  search.oninput=status.onchange=filter;
+  byId("country-reset").onclick=()=>{search.value=status.value="";filter();search.focus();};
+  filter();
+}
