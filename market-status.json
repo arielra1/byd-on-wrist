@@ -120,7 +120,7 @@
     {
       "code": "EC",
       "status": "trial",
-      "verification": "unconfirmed"
+      "verification": "connection-reported"
     },
     {
       "code": "EE",
