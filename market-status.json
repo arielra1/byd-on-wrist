@@ -4,411 +4,514 @@
   "markets": [
     {
       "code": "AE",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "AL",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "AR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "AT",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "AU",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BD",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BE",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "BG",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BH",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BN",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BO",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "BT",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "CH",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "CL",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "CO",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "CR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "CY",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "CZ",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "DE",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "DK",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "DO",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "EC",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "EE",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "EG",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "ES",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "FI",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "FR",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "GB",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "GR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "GT",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "HK",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "HN",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "HR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "HU",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "ID",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "IE",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "IL",
-      "status": "trial"
+      "status": "trial",
+      "verification": "connection-reported"
     },
     {
       "code": "IN",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "IS",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "IT",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "JO",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "JP",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "KH",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "KR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "KW",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "KZ",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "LA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "LI",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "LK",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "LT",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "LU",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "LV",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MC",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MD",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "ME",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MK",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MM",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MN",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MO",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MT",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MU",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MV",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MX",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "MY",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "NC",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "NI",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "NL",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "NO",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "NP",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "NZ",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "OM",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "PA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "PE",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "PF",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "PH",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "PK",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "PL",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "PT",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "PY",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "QA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "RE",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "RO",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "RS",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "SA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "SE",
-      "status": "trial"
+      "status": "trial",
+      "verification": "unconfirmed"
     },
     {
       "code": "SG",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "SI",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "SK",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "SV",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "TH",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "TR",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "UA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "UY",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "UZ",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "VA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "VN",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     },
     {
       "code": "XK",
-      "status": "review"
+      "status": "review",
+      "verification": "unconfirmed"
     },
     {
       "code": "ZA",
-      "status": "preparing"
+      "status": "preparing",
+      "verification": "unconfirmed"
     }
   ],
   "priority": [
     "EC",
     "MX"
-  ]
+  ],
+  "verificationAsOf": "2026-12-21",
+  "verificationDefinition": "Country-specific reported fresh vehicle read, not availability or assurance of session continuity. Unconfirmed is not a prerequisite for trial access."
 }
